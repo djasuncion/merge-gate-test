@@ -1,0 +1,1 @@
+{"name":"merge-gate-test","version":"0.0.1","private":true,"scripts":{"verify":"node test.js","score":"node -e \"console.log('score ok')\""}}
